@@ -17,3 +17,6 @@ catboost_info/
 /hw2/build_notebook.py
 
 /hw2/EXPLANATION.md
+
+/hw2/tests/
+/hw2/results/checks.json

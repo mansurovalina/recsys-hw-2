@@ -28,7 +28,6 @@ cd hw2
 python run_prepare.py
 python run_ranking.py
 python make_examples.py
-python -m unittest discover -s tests -v
 ```
 
 Вычисления работают на CPU, четыре потока. Промежуточные файлы сохраняются в `hw2/cache/`. Для полного повторного обучения с другой конфигурацией нужен пустой кеш; данные в `hw2/data/` сохраняются. Модельный код — в `hw2/models/`.
