@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "sample_users": 6000,
+  "catalog_limit": 12000,
+  "min_history_positives": 3,
+  "embedding_dim": 32,
+  "lightgcn_layers": 2,
+  "lightgcn_epochs": 25,
+  "neighbors_per_source": 60,
+  "text_max_features": 30000,
+  "text_chars": 5000,
+  "text_svd_dim": 64,
+  "anchor_limit": 20,
+  "list_limit": 30,
+  "candidate_limit": 200
+}

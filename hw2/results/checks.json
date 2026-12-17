@@ -1,0 +1,18 @@
+{
+  "unit_tests": 5,
+  "unit_tests_passed": 5,
+  "notebook_cells": 27,
+  "executed_code_cells": 18,
+  "notebook_errors": 0,
+  "reviewed_figures": 3,
+  "main_metric_repeat_max_delta": 0.0,
+  "candidate_invariants": "checked for every evaluated user and both list orderings",
+  "publication_excludes": [
+    "data",
+    "weights",
+    "caches",
+    "environment",
+    "local handoff notes",
+    "private EXPLANATION.md"
+  ]
+}

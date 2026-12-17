@@ -1,0 +1,17 @@
+{
+  "fit_users": 3015,
+  "rank_fit_users": 2985,
+  "fit_examples": 86990,
+  "fit_positive_share": 0.25200597769858607,
+  "validation_groups_observed": 62832,
+  "groups_without_observed_validation_candidates": 30958,
+  "validation_groups_no_positive": 34747,
+  "validation_groups_evaluated": 28085,
+  "singleton_groups": 22424,
+  "informative_groups": 20921,
+  "informative_relevance_NDCG@10": 0.7356345525270592,
+  "informative_attractiveness_NDCG@10": 0.7496235134160919,
+  "relevance_NDCG@10": 0.803069626968795,
+  "attractiveness_NDCG@10": 0.8134902447633278,
+  "protocol": "Одинаковые наблюдавшиеся valid-кандидаты после фильтра, группа user-anchor; нулевые по положительным целям группы исключены."
+}

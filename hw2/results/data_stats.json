@@ -1,0 +1,26 @@
+{
+  "full_users": 75910,
+  "eligible_users": 75749,
+  "full_items": 104503,
+  "full_train_items": 104503,
+  "full_test_items": 104503,
+  "ratings": {
+    "train_0": 36393080,
+    "train_1": 5792423,
+    "test_0": 8166230,
+    "test_1": 1157843
+  },
+  "sample_users": 6000,
+  "sample_train": 3334195,
+  "sample_test": 737128,
+  "sample_items": 104332,
+  "catalog_items": 12000,
+  "full_metadata_items": 104503,
+  "sample_train_positives": 463820,
+  "sample_test_positives": 92285,
+  "catalog_test_positives": 43587,
+  "catalog_test_ratings": 284507,
+  "catalog_train_ratings": 1864467,
+  "catalog_history_ratings": 1120825,
+  "catalog_history_positives": 187760
+}
