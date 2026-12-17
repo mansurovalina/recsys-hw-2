@@ -20,3 +20,8 @@ catboost_info/
 
 /hw2/tests/
 /hw2/results/checks.json
+
+/hw2/results/run_manifest.json
+/hw2/results/final_metrics.csv
+/hw2/results/lightgcn_loss.json
+/hw2/results/ranker_fit.json
